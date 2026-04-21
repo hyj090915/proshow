@@ -1,0 +1,7 @@
+CREATE TABLE email_verifications (
+    id         BIGINT AUTO_INCREMENT PRIMARY KEY,
+    email      VARCHAR(100) NOT NULL,
+    token      VARCHAR(100) NOT NULL UNIQUE,
+    expires_at DATETIME NOT NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

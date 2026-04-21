@@ -1,0 +1,2 @@
+ALTER TABLE users ADD COLUMN grade INT NULL;
+ALTER TABLE users ADD COLUMN class_num INT NULL;
